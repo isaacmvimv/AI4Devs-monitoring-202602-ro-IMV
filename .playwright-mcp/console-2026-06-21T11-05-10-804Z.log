@@ -1,0 +1,12 @@
+[     678ms] [WARNING] Duplicate route path: /setup/vercel/site-selection-embedded @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     680ms] [WARNING] Duplicate route path: /rum/application/create @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     681ms] [WARNING] Duplicate route path: /ci/settings/visibility/repositories @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     682ms] [WARNING] Duplicate route path: /ci/settings/visibility/ingestion @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     682ms] [WARNING] Duplicate route path: /ci/settings/visibility/github @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     682ms] [WARNING] Duplicate route path: /ci/settings/visibility/azure-devops @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     682ms] [WARNING] Duplicate route path: /ci/settings/test-optimization/default @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     682ms] [WARNING] Duplicate route path: /ci/settings/test-optimization/advanced-features @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     682ms] [WARNING] Duplicate route path: /ci/settings/test-optimization/flaky-test-management @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     684ms] [WARNING] Duplicate route path: /personal-settings/change-password @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[     686ms] [WARNING] Duplicate route path: /software/settings/get-started @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[    3377ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://app.datadoghq.eu/api/ui/query/scalar:0

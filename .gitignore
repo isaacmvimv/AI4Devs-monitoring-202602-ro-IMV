@@ -1,12 +1,15 @@
 # Ignore in all directories
 **/.DS_Store
-#**/.env
+**/.env
 **/.env.example
 **/node_modules
 **/prompts_master.md
 
 **/.terraform/
-**/.terraform.lock.hcl  
+**/.terraform.lock.hcl
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
 
 # other dependencies
 **/.pnp
@@ -28,4 +31,5 @@ yarn-error.log*
 .idea
 .vscode
 
-# .env
+
+.env

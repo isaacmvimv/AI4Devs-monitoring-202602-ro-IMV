@@ -1,0 +1,645 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#single-page-app_layout_page__main-content"
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - generic [ref=e8]: Welcome, Isaac!
+          - button "Get Started" [ref=e11] [cursor=pointer]:
+            - text: Get Started
+            - generic [ref=e12]:
+              - img
+        - generic [ref=e13]:
+          - generic [ref=e14]: You have 14 days left in your trial.
+          - link "Upgrade" [ref=e16] [cursor=pointer]:
+            - /url: /account/billing
+      - generic [ref=e17]:
+        - button "Search Datadog" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]:
+            - img
+          - text: Search Datadog
+          - generic [ref=e21]:
+            - generic "Ctrl" [ref=e22]: ctrl
+            - generic "k" [ref=e23]
+        - button "Toggle AI assistant" [ref=e27] [cursor=pointer]:
+          - img [ref=e28]
+          - generic [ref=e30]: Ask Bits
+      - navigation "Main" [ref=e31]:
+        - group "Header" [ref=e32]:
+          - generic [ref=e33]:
+            - link "Home" [ref=e34] [cursor=pointer]:
+              - /url: /help/quick_start
+              - img [ref=e35]
+            - generic:
+              - button "Hide menu" [ref=e39] [cursor=pointer]:
+                - img [ref=e40]
+              - button "Minimize menu" [ref=e42] [cursor=pointer]:
+                - img [ref=e43]
+        - generic [ref=e45]:
+          - list "Datadog products" [ref=e47]:
+            - listitem [ref=e48]:
+              - link "Bits AI" [ref=e50] [cursor=pointer]:
+                - /url: /ask
+                - generic [ref=e51]:
+                  - img [ref=e52]
+                  - generic [ref=e55]: Bits AI
+            - listitem [ref=e56]:
+              - link "Dashboards" [ref=e58] [cursor=pointer]:
+                - /url: /dashboard/lists
+                - generic [ref=e59]:
+                  - img [ref=e60]
+                  - generic [ref=e63]: Dashboards
+            - listitem [ref=e64]:
+              - link "Monitoring" [ref=e66] [cursor=pointer]:
+                - /url: /monitors/manage
+                - generic [ref=e67]:
+                  - img [ref=e68]
+                  - generic [ref=e71]: Monitoring
+            - listitem [ref=e72]:
+              - link "Developer Portal" [ref=e74] [cursor=pointer]:
+                - /url: /idp
+                - generic [ref=e75]:
+                  - img [ref=e76]
+                  - generic [ref=e79]: Developer Portal
+            - listitem [ref=e80]:
+              - link "Incident Response" [ref=e82] [cursor=pointer]:
+                - /url: /incidents
+                - generic [ref=e83]:
+                  - img [ref=e84]
+                  - generic [ref=e87]: Incident Response
+            - listitem [ref=e88]:
+              - link "Automation" [ref=e90] [cursor=pointer]:
+                - /url: /actions
+                - generic [ref=e91]:
+                  - img [ref=e92]
+                  - generic [ref=e95]: Automation
+            - listitem [ref=e96]:
+              - link "Infrastructure" [ref=e98] [cursor=pointer]:
+                - /url: /infrastructure
+                - generic [ref=e99]:
+                  - img [ref=e100]
+                  - generic [ref=e103]: Infrastructure
+            - listitem [ref=e104]:
+              - link "Cloud Cost" [ref=e106] [cursor=pointer]:
+                - /url: /cost/onboarding
+                - generic [ref=e107]:
+                  - img [ref=e108]
+                  - generic [ref=e111]: Cloud Cost
+            - listitem [ref=e112]:
+              - link "APM" [ref=e114] [cursor=pointer]:
+                - /url: /apm/home
+                - generic [ref=e115]:
+                  - img [ref=e116]
+                  - generic [ref=e119]: APM
+            - listitem [ref=e120]:
+              - link "Digital Experience" [ref=e122] [cursor=pointer]:
+                - /url: /synthetics/tests
+                - generic [ref=e123]:
+                  - img [ref=e124]
+                  - generic [ref=e127]: Digital Experience
+            - listitem [ref=e128]:
+              - link "Software Delivery" [ref=e130] [cursor=pointer]:
+                - /url: /ci
+                - generic [ref=e131]:
+                  - img [ref=e132]
+                  - generic [ref=e135]: Software Delivery
+            - listitem [ref=e136]:
+              - link "Security" [ref=e138] [cursor=pointer]:
+                - /url: /security/getting-started
+                - generic [ref=e139]:
+                  - img [ref=e140]
+                  - generic [ref=e143]: Security
+            - listitem [ref=e144]:
+              - link "Data Observability" [ref=e146] [cursor=pointer]:
+                - /url: /data-obs
+                - generic [ref=e147]:
+                  - img [ref=e148]
+                  - generic [ref=e151]: Data Observability
+            - listitem [ref=e152]:
+              - link "AI Observability" [ref=e154] [cursor=pointer]:
+                - /url: /llm
+                - generic [ref=e155]:
+                  - img [ref=e156]
+                  - generic [ref=e159]: AI Observability
+            - listitem [ref=e160]:
+              - link "Errors" [ref=e162] [cursor=pointer]:
+                - /url: /error-tracking
+                - generic [ref=e163]:
+                  - img [ref=e164]
+                  - generic [ref=e167]: Errors
+            - listitem [ref=e168]:
+              - link "Metrics" [ref=e170] [cursor=pointer]:
+                - /url: /metric/overview
+                - generic [ref=e171]:
+                  - img [ref=e172]
+                  - generic [ref=e175]: Metrics
+            - listitem [ref=e176]:
+              - link "Logs" [ref=e178] [cursor=pointer]:
+                - /url: /logs
+                - generic [ref=e179]:
+                  - img [ref=e180]
+                  - generic [ref=e183]: Logs
+          - button [ref=e184] [cursor=pointer]
+          - generic [ref=e185]:
+            - list "Useful links and tools" [ref=e186]:
+              - listitem [ref=e187]:
+                - link "Integrations" [ref=e189] [cursor=pointer]:
+                  - /url: /integrations
+                  - generic [ref=e190]:
+                    - img [ref=e191]
+                    - generic [ref=e194]: Integrations
+              - listitem [ref=e195]:
+                - link "Profile" [ref=e197] [cursor=pointer]:
+                  - /url: /personal-settings
+                  - generic [ref=e198]:
+                    - img [ref=e200]
+                    - generic [ref=e203]:
+                      - generic [ref=e205]:
+                        - generic [ref=e208]: isaac.mani@gammacom.es
+                        - generic [ref=e209]: isaac.mani@gammacom.es
+                      - generic [ref=e211]:
+                        - generic [ref=e214]: Gamma Telecomunicaciones
+                        - generic [ref=e216]: Gamma Telecomunicaciones
+            - generic [ref=e217]:
+              - link "Invite" [disabled] [ref=e219] [cursor=pointer]:
+                - /url: /organization-settings/users/invite
+                - generic [ref=e220]:
+                  - img [ref=e221]
+                  - generic [ref=e223]: Invite
+              - button "Support" [disabled] [ref=e225] [cursor=pointer]:
+                - generic [ref=e226]:
+                  - img [ref=e227]
+                  - generic [ref=e229]: Support
+              - link "NEW Help" [ref=e231] [cursor=pointer]:
+                - /url: /help
+                - generic [ref=e232]:
+                  - generic [ref=e233]: NEW
+                  - img [ref=e234]:
+                    - img [ref=e235]
+                  - generic [ref=e239]: Help
+    - generic [ref=e241]:
+      - banner [ref=e242]:
+        - generic [ref=e243]:
+          - generic [ref=e244]:
+            - generic [ref=e248] [cursor=pointer]:
+              - checkbox "Favorite this dashboard" [ref=e250]:
+                - generic:
+                  - img
+                  - img
+              - banner "LTI Project - EC2 Monitoring" [ref=e251]:
+                - heading "LTI Project - EC2 Monitoring" [level=1] [ref=e252]
+                - button "Edit dashboard title, description & tags" [ref=e253]:
+                  - generic [ref=e254]:
+                    - img
+            - generic [ref=e256]:
+              - group [ref=e257]:
+                - button "Show sharing menu" [ref=e258]:
+                  - button "Show sharing menu" [ref=e259] [cursor=pointer]:
+                    - generic [ref=e260]:
+                      - img
+                    - text: Share
+              - button "Show anomaly detection configuration" [ref=e261]:
+                - button "Show anomaly detection configuration" [ref=e262] [cursor=pointer]:
+                  - generic [ref=e263]:
+                    - img
+                  - text: Anomalies
+              - button "Show Overlays" [ref=e266] [cursor=pointer]:
+                - generic [ref=e267]:
+                  - img
+                - text: Show Overlays
+              - button "Open dashboard options" [ref=e268] [cursor=pointer]:
+                - generic [ref=e269]:
+                  - img
+                - text: Configure
+              - generic [ref=e275]:
+                - heading "Keyboard Shortcuts" [level=3] [ref=e277]
+                - generic [ref=e278]:
+                  - generic [ref=e279]:
+                    - text: Copy widget
+                    - generic [ref=e280]: Hover over widget
+                  - generic [ref=e282]:
+                    - generic "Ctrl" [ref=e283]: ctrl
+                    - text: +
+                    - generic "c" [ref=e284]
+                  - generic [ref=e285]: Lock/unlock time cursor
+                  - generic "l" [ref=e288]
+                  - generic [ref=e289]: Add graph to beginning of timeboard
+                  - generic "n" [ref=e292]
+                  - generic [ref=e293]: Open/close widget tray
+                  - generic [ref=e295]:
+                    - generic "Ctrl" [ref=e296]: ctrl
+                    - text: +
+                    - generic "E" [ref=e297]: e
+                  - generic [ref=e298]: Show/hide legend inspector
+                  - generic [ref=e299]:
+                    - generic "h" [ref=e301]
+                    - generic [ref=e302]:
+                      - text: or
+                      - 'generic "`" [ref=e304]'
+                  - generic [ref=e305]:
+                    - text: Add widget to selection
+                    - generic [ref=e306]: Click on widget header
+                  - generic [ref=e308]:
+                    - generic "Shift" [ref=e309]: shift
+                    - text: +
+                    - generic "Click" [ref=e310]: click
+                  - generic [ref=e311]:
+                    - text: Lasso selection
+                    - generic [ref=e312]: Click and drag from background
+                  - generic [ref=e314]:
+                    - generic "Click" [ref=e315]: click
+                    - text: +
+                    - generic "Drag" [ref=e316]: drag
+                  - generic [ref=e317]: Create group from selection
+                  - generic [ref=e319]:
+                    - generic "Ctrl" [ref=e320]: ctrl
+                    - text: +
+                    - generic "G" [ref=e321]: g
+                  - generic [ref=e322]:
+                    - text: Edit group display options
+                    - generic [ref=e323]: Rename and background color
+                  - generic [ref=e325]:
+                    - generic "Hover" [ref=e326]: hover
+                    - text: +
+                    - generic "D" [ref=e327]: d
+                  - generic [ref=e328]: Collapse hovered group
+                  - generic [ref=e330]:
+                    - generic "Hover" [ref=e331]: hover
+                    - text: +
+                    - generic "C" [ref=e332]: c
+                  - generic [ref=e333]: Open hovered group
+                  - generic [ref=e335]:
+                    - generic "Hover" [ref=e336]: hover
+                    - text: +
+                    - generic "O" [ref=e337]: o
+                  - generic [ref=e338]: Open/Collapse all groups
+                  - generic [ref=e340]:
+                    - generic "Alt" [ref=e341]: alt
+                    - text: +
+                    - generic "Click" [ref=e342]: click
+                  - generic [ref=e343]:
+                    - text: Open full screen view
+                    - generic [ref=e344]: Double-click on widget header
+                  - generic "Double-click" [ref=e347]: double-click
+                  - generic [ref=e348]: Toggle TV mode
+                  - generic "F" [ref=e351]: f
+                  - generic [ref=e352]: Zoom out time
+                  - generic [ref=e354]:
+                    - generic "Alt" [ref=e355]: alt
+                    - text: +
+                    - generic "[" [ref=e356]
+                  - generic [ref=e357]: Zoom in time
+                  - generic [ref=e359]:
+                    - generic "Alt" [ref=e360]: alt
+                    - text: +
+                    - generic "]" [ref=e361]
+                  - generic [ref=e362]: Open/close shortcut panel
+                  - generic [ref=e364]:
+                    - generic "shift" [ref=e365]
+                    - text: +
+                    - generic "?" [ref=e366]
+                  - generic [ref=e367]: Open/close version history panel
+                  - generic [ref=e369]:
+                    - generic "shift" [ref=e370]
+                    - text: +
+                    - generic "V" [ref=e371]: v
+                  - generic [ref=e372]: Open/close anomaly insights
+                  - generic [ref=e374]:
+                    - generic "Ctrl" [ref=e375]: ctrl
+                    - text: +
+                    - generic "I" [ref=e376]: i
+              - group [ref=e393] [cursor=pointer]:
+                - button "Add Widgets" [ref=e394]:
+                  - generic [ref=e395]:
+                    - img
+                  - text: Add Widgets
+                - button "Dashboard tab actions" [ref=e397]:
+                  - generic [ref=e398]:
+                    - img
+          - generic [ref=e400]:
+            - generic [ref=e403]:
+              - button "Add template variable" [ref=e405] [cursor=pointer]:
+                - generic [ref=e406]:
+                  - img
+                - text: Add Variable
+              - button "Show help" [ref=e408] [cursor=pointer]:
+                - generic [ref=e409]:
+                  - img
+            - generic [ref=e417]:
+              - generic [ref=e418]:
+                - generic: 1h
+                - textbox "Time range picker" [ref=e423]:
+                  - /placeholder: " "
+                  - text: Past 1 Hour
+                - button "Pin time" [ref=e424] [cursor=pointer]:
+                  - img [ref=e425]
+                - img
+                - generic [ref=e427]: UTC
+              - generic [ref=e428]:
+                - group [ref=e429]:
+                  - button "Step Back" [ref=e430] [cursor=pointer]:
+                    - generic [ref=e431]:
+                      - img
+                  - button "Pause" [ref=e432] [cursor=pointer]:
+                    - generic [ref=e433]:
+                      - img
+                  - button "Step Forward" [ref=e434] [cursor=pointer]:
+                    - generic [ref=e435]:
+                      - img
+                - button "Zoom Out Time Range" [ref=e436] [cursor=pointer]:
+                  - generic [ref=e437]:
+                    - img
+      - generic [ref=e442]:
+        - generic:
+          - status [ref=e445]
+          - generic:
+            - generic:
+              - group:
+                - button "Instance Health"
+                - button "Collapse group (C) Instance Health" [ref=e447]:
+                  - generic [ref=e449]:
+                    - button "Collapse group (C)" [expanded] [ref=e452] [cursor=pointer]:
+                      - generic [ref=e453]:
+                        - img
+                    - generic [ref=e459]: Instance Health
+                - generic [ref=e463]:
+                  - generic:
+                    - group [ref=e469]:
+                      - button "Backend - CPU %" [ref=e470]
+                      - generic [ref=e475]:
+                        - banner [ref=e476]:
+                          - button "Backend - CPU %" [ref=e477]:
+                            - heading "Backend - CPU %" [level=3] [ref=e478]
+                        - generic [ref=e487]: 1.1 %
+                      - button "Backend - CPU %" [ref=e488]
+                    - group [ref=e493]:
+                      - button "Frontend - CPU %" [ref=e494]
+                      - generic [ref=e499]:
+                        - banner [ref=e500]:
+                          - button "Frontend - CPU %" [ref=e501]:
+                            - heading "Frontend - CPU %" [level=3] [ref=e502]
+                        - generic [ref=e511]: 56.1 %
+                      - button "Frontend - CPU %" [ref=e512]
+                    - group [ref=e517]:
+                      - button "EC2 Status Checks" [ref=e518]
+                      - generic [ref=e523]:
+                        - banner [ref=e524]:
+                          - button "EC2 Status Checks" [ref=e525]:
+                            - heading "EC2 Status Checks" [level=3] [ref=e526]
+                        - heading "No value reported for service check aws.ec2.host_status" [level=2] [ref=e532]
+                      - button "EC2 Status Checks" [ref=e533]
+                  - status [ref=e534]
+                - button "Instance Health"
+            - button "Resize handle" [ref=e535]:
+              - img "Resize handle" [ref=e536]
+            - button "Resize handle" [ref=e538]:
+              - img "Resize handle" [ref=e539]
+          - status [ref=e541]
+          - generic:
+            - generic:
+              - group:
+                - button "CPU & Compute"
+                - button "Collapse group (C) CPU & Compute" [ref=e543]:
+                  - generic [ref=e545]:
+                    - button "Collapse group (C)" [expanded] [ref=e548] [cursor=pointer]:
+                      - generic [ref=e549]:
+                        - img
+                    - generic [ref=e555]: CPU & Compute
+                - generic [ref=e559]:
+                  - group [ref=e565]:
+                    - button "CPU Utilization" [ref=e566]
+                    - generic [ref=e571]:
+                      - banner [ref=e572]:
+                        - button "CPU Utilization" [ref=e573]:
+                          - heading "CPU Utilization" [level=3] [ref=e574]
+                      - generic [ref=e579]:
+                        - img [ref=e580]:
+                          - generic [ref=e582]:
+                            - generic [ref=e584]: Percent
+                            - generic [ref=e585]:
+                              - generic [ref=e587]: "0"
+                              - generic [ref=e589]: "20"
+                              - generic [ref=e591]: "40"
+                              - generic [ref=e593]: "60"
+                              - generic [ref=e595]: "80"
+                        - img
+                        - img:
+                          - generic [ref=e601]:
+                            - generic [ref=e602]:
+                              - generic: 10:15
+                            - generic [ref=e603]:
+                              - generic: 10:30
+                            - generic [ref=e604]:
+                              - generic: 10:45
+                            - generic [ref=e605]:
+                              - generic: 11:00
+                        - img
+                    - button "CPU Utilization" [ref=e611]
+                  - status [ref=e612]
+                - button "CPU & Compute"
+            - button "Resize handle" [ref=e613]:
+              - img "Resize handle" [ref=e614]
+            - button "Resize handle" [ref=e616]:
+              - img "Resize handle" [ref=e617]
+          - status [ref=e619]
+          - generic:
+            - generic:
+              - group:
+                - button "Network"
+                - button "Collapse group (C) Network" [ref=e621]:
+                  - generic [ref=e623]:
+                    - button "Collapse group (C)" [expanded] [ref=e626] [cursor=pointer]:
+                      - generic [ref=e627]:
+                        - img
+                    - generic [ref=e633]: Network
+                - generic [ref=e637]:
+                  - generic:
+                    - group [ref=e643]:
+                      - button "Network In" [ref=e644]
+                      - generic [ref=e649]:
+                        - banner [ref=e650]:
+                          - button "Network In" [ref=e651]:
+                            - heading "Network In" [level=3] [ref=e652]
+                        - generic [ref=e657]:
+                          - img [ref=e658]:
+                            - generic [ref=e660]:
+                              - generic [ref=e662]: Mebibytes/minute
+                              - generic [ref=e663]:
+                                - generic [ref=e665]: "0"
+                                - generic [ref=e667]: "128"
+                                - generic [ref=e669]: "256"
+                                - generic [ref=e671]: "384"
+                          - img
+                          - img:
+                            - generic [ref=e677]:
+                              - generic [ref=e678]:
+                                - generic: 10:15
+                              - generic [ref=e679]:
+                                - generic: 10:30
+                              - generic [ref=e680]:
+                                - generic: 10:45
+                              - generic [ref=e681]:
+                                - generic: 11:00
+                          - img
+                      - button "Network In" [ref=e687]
+                    - group [ref=e692]:
+                      - button "Network Out" [ref=e693]
+                      - generic [ref=e698]:
+                        - banner [ref=e699]:
+                          - button "Network Out" [ref=e700]:
+                            - heading "Network Out" [level=3] [ref=e701]
+                        - generic [ref=e706]:
+                          - img [ref=e707]:
+                            - generic [ref=e709]:
+                              - generic [ref=e711]: Mebibytes/minute
+                              - generic [ref=e712]:
+                                - generic [ref=e714]: "0"
+                                - generic [ref=e716]: "0.5"
+                                - generic [ref=e718]: "1"
+                                - generic [ref=e720]: "1.5"
+                          - img
+                          - img:
+                            - generic [ref=e726]:
+                              - generic [ref=e727]:
+                                - generic: 10:15
+                              - generic [ref=e728]:
+                                - generic: 10:30
+                              - generic [ref=e729]:
+                                - generic: 10:45
+                              - generic [ref=e730]:
+                                - generic: 11:00
+                          - img
+                      - button "Network Out" [ref=e736]
+                  - status [ref=e737]
+                - button "Network"
+            - button "Resize handle" [ref=e738]:
+              - img "Resize handle" [ref=e739]
+            - button "Resize handle" [ref=e741]:
+              - img "Resize handle" [ref=e742]
+          - status [ref=e744]
+          - generic:
+            - generic:
+              - group:
+                - button "Disk I/O"
+                - button "Collapse group (C) Disk I/O" [ref=e746]:
+                  - generic [ref=e748]:
+                    - button "Collapse group (C)" [expanded] [ref=e751] [cursor=pointer]:
+                      - generic [ref=e752]:
+                        - img
+                    - generic [ref=e758]: Disk I/O
+                - generic [ref=e762]:
+                  - generic:
+                    - group [ref=e768]:
+                      - button "Disk Read Bytes" [ref=e769]
+                      - generic [ref=e774]:
+                        - banner [ref=e775]:
+                          - button "Disk Read Bytes" [ref=e776]:
+                            - heading "Disk Read Bytes" [level=3] [ref=e777]
+                        - generic [ref=e782]:
+                          - img [ref=e783]:
+                            - generic [ref=e787]:
+                              - generic [ref=e789]: "0"
+                              - generic [ref=e791]: "50"
+                              - generic [ref=e793]: "100"
+                              - generic [ref=e795]: "150"
+                          - img
+                          - img:
+                            - generic [ref=e801]:
+                              - generic [ref=e802]:
+                                - generic: 10:15
+                              - generic [ref=e803]:
+                                - generic: 10:30
+                              - generic [ref=e804]:
+                                - generic: 10:45
+                              - generic [ref=e805]:
+                                - generic: 11:00
+                          - img
+                      - button "Disk Read Bytes" [ref=e810]
+                    - group [ref=e815]:
+                      - button "Disk Write Bytes" [ref=e816]
+                      - generic [ref=e821]:
+                        - banner [ref=e822]:
+                          - button "Disk Write Bytes" [ref=e823]:
+                            - heading "Disk Write Bytes" [level=3] [ref=e824]
+                        - generic [ref=e829]:
+                          - img [ref=e830]:
+                            - generic [ref=e834]:
+                              - generic [ref=e836]: "0"
+                              - generic [ref=e838]: "50"
+                              - generic [ref=e840]: "100"
+                              - generic [ref=e842]: "150"
+                          - img
+                          - img:
+                            - generic [ref=e848]:
+                              - generic [ref=e849]:
+                                - generic: 10:15
+                              - generic [ref=e850]:
+                                - generic: 10:30
+                              - generic [ref=e851]:
+                                - generic: 10:45
+                              - generic [ref=e852]:
+                                - generic: 11:00
+                          - img
+                      - button "Disk Write Bytes" [ref=e857]
+                  - status [ref=e858]
+                - button "Disk I/O"
+            - button "Resize handle" [ref=e859]:
+              - img "Resize handle" [ref=e860]
+            - button "Resize handle" [ref=e862]:
+              - img "Resize handle" [ref=e863]
+          - generic [ref=e865]:
+            - button [ref=e868] [cursor=pointer]:
+              - generic [ref=e869]:
+                - img [ref=e871]
+                - generic [ref=e872]:
+                  - text: Add
+                  - img [ref=e873]
+                  - text: Widgets or
+                  - img [ref=e875]
+                  - text: Powerpacks
+            - status [ref=e877]
+        - status [ref=e878]
+    - contentinfo "Datadog Copyright and Legal Information" [ref=e884]:
+      - list [ref=e886]:
+        - listitem [ref=e887]: Copyright Datadog, Inc. 2026
+        - listitem [ref=e888]:
+          - generic [ref=e889]: "Version:"
+          - text: "35.120061625"
+        - listitem [ref=e890]:
+          - link "Master Subscription Agreement" [ref=e891] [cursor=pointer]:
+            - /url: https://www.datadoghq.com/legal/msa/
+        - listitem [ref=e892]:
+          - link "Privacy Policy" [ref=e893] [cursor=pointer]:
+            - /url: https://www.datadoghq.com/legal/privacy/
+        - listitem [ref=e894]:
+          - link "Cookie Policy" [ref=e895] [cursor=pointer]:
+            - /url: https://www.datadoghq.com/legal/cookies/
+        - listitem [ref=e896]:
+          - generic [ref=e897]:
+            - 'link "Datadog Status : All Systems Operational" [ref=e898] [cursor=pointer]':
+              - /url: https://status.datadoghq.eu
+              - text: Datadog Status →
+              - generic [ref=e899]: ": All Systems Operational"
+            - generic [ref=e902]: All Systems Operational
+  - generic [ref=e903]:
+    - button "Return to the popover handle" [ref=e906]
+    - generic [ref=e908]:
+      - button "Dismiss feature highlight" [ref=e909] [cursor=pointer]:
+        - generic [ref=e910]:
+          - img
+      - generic [ref=e911]:
+        - heading "Organize with Tabsnew" [level=4] [ref=e912]:
+          - generic [ref=e913]: Organize with Tabsnew
+        - paragraph [ref=e914]: You can now add tabs to your dashboard to organize widgets into separate views. Click the dropdown arrow to add a new tab.
+    - button "Return to the popover handle" [ref=e915]
+  - generic:
+    - generic:
+      - generic:
+        - generic: Ask AI
+        - button:
+          - generic:
+            - img
+      - dialog
+  - iframe [ref=e916]:
+    

@@ -1,0 +1,329 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#single-page-app_layout_page__main-content"
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - generic [ref=e8]: Welcome, Isaac!
+          - button "Get Started" [ref=e11] [cursor=pointer]:
+            - text: Get Started
+            - generic [ref=e12]:
+              - img
+        - generic [ref=e13]:
+          - generic [ref=e14]: You have 14 days left in your trial.
+          - link "Upgrade" [ref=e16] [cursor=pointer]:
+            - /url: /account/billing
+      - generic [ref=e17]:
+        - button "Search Datadog" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]:
+            - img
+          - text: Search Datadog
+          - generic [ref=e21]:
+            - generic "Ctrl" [ref=e22]: ctrl
+            - generic "k" [ref=e23]
+        - button "Toggle AI assistant" [ref=e27] [cursor=pointer]:
+          - img [ref=e28]
+          - generic [ref=e30]: Ask Bits
+      - navigation "Main" [ref=e31]:
+        - group "Header" [ref=e32]:
+          - generic [ref=e33]:
+            - link "Home" [ref=e34] [cursor=pointer]:
+              - /url: /help/quick_start
+              - img [ref=e35]
+            - generic:
+              - button "Hide menu" [ref=e39] [cursor=pointer]:
+                - img [ref=e40]
+              - button "Minimize menu" [ref=e42] [cursor=pointer]:
+                - img [ref=e43]
+        - generic [ref=e45]:
+          - list "Datadog products" [ref=e47]:
+            - listitem [ref=e48]:
+              - link "Bits AI" [ref=e50] [cursor=pointer]:
+                - /url: /ask
+                - generic [ref=e51]:
+                  - img [ref=e52]
+                  - generic [ref=e55]: Bits AI
+            - listitem [ref=e56]:
+              - link "Dashboards" [ref=e58] [cursor=pointer]:
+                - /url: /dashboard/lists
+                - generic [ref=e59]:
+                  - img [ref=e60]
+                  - generic [ref=e63]: Dashboards
+            - listitem [ref=e64]:
+              - link "Monitoring" [ref=e66] [cursor=pointer]:
+                - /url: /monitors/manage
+                - generic [ref=e67]:
+                  - img [ref=e68]
+                  - generic [ref=e71]: Monitoring
+            - listitem [ref=e72]:
+              - link "Developer Portal" [ref=e74] [cursor=pointer]:
+                - /url: /idp
+                - generic [ref=e75]:
+                  - img [ref=e76]
+                  - generic [ref=e79]: Developer Portal
+            - listitem [ref=e80]:
+              - link "Incident Response" [ref=e82] [cursor=pointer]:
+                - /url: /incidents
+                - generic [ref=e83]:
+                  - img [ref=e84]
+                  - generic [ref=e87]: Incident Response
+            - listitem [ref=e88]:
+              - link "Automation" [ref=e90] [cursor=pointer]:
+                - /url: /actions
+                - generic [ref=e91]:
+                  - img [ref=e92]
+                  - generic [ref=e95]: Automation
+            - listitem [ref=e96]:
+              - link "Infrastructure" [ref=e98] [cursor=pointer]:
+                - /url: /infrastructure
+                - generic [ref=e99]:
+                  - img [ref=e100]
+                  - generic [ref=e103]: Infrastructure
+            - listitem [ref=e104]:
+              - link "Cloud Cost" [ref=e106] [cursor=pointer]:
+                - /url: /cost/onboarding
+                - generic [ref=e107]:
+                  - img [ref=e108]
+                  - generic [ref=e111]: Cloud Cost
+            - listitem [ref=e112]:
+              - link "APM" [ref=e114] [cursor=pointer]:
+                - /url: /apm/home
+                - generic [ref=e115]:
+                  - img [ref=e116]
+                  - generic [ref=e119]: APM
+            - listitem [ref=e120]:
+              - link "Digital Experience" [ref=e122] [cursor=pointer]:
+                - /url: /synthetics/tests
+                - generic [ref=e123]:
+                  - img [ref=e124]
+                  - generic [ref=e127]: Digital Experience
+            - listitem [ref=e128]:
+              - link "Software Delivery" [ref=e130] [cursor=pointer]:
+                - /url: /ci
+                - generic [ref=e131]:
+                  - img [ref=e132]
+                  - generic [ref=e135]: Software Delivery
+            - listitem [ref=e136]:
+              - link "Security" [ref=e138] [cursor=pointer]:
+                - /url: /security/getting-started
+                - generic [ref=e139]:
+                  - img [ref=e140]
+                  - generic [ref=e143]: Security
+            - listitem [ref=e144]:
+              - link "Data Observability" [ref=e146] [cursor=pointer]:
+                - /url: /data-obs
+                - generic [ref=e147]:
+                  - img [ref=e148]
+                  - generic [ref=e151]: Data Observability
+            - listitem [ref=e152]:
+              - link "AI Observability" [ref=e154] [cursor=pointer]:
+                - /url: /llm
+                - generic [ref=e155]:
+                  - img [ref=e156]
+                  - generic [ref=e159]: AI Observability
+            - listitem [ref=e160]:
+              - link "Errors" [ref=e162] [cursor=pointer]:
+                - /url: /error-tracking
+                - generic [ref=e163]:
+                  - img [ref=e164]
+                  - generic [ref=e167]: Errors
+            - listitem [ref=e168]:
+              - link "Metrics" [ref=e170] [cursor=pointer]:
+                - /url: /metric/overview
+                - generic [ref=e171]:
+                  - img [ref=e172]
+                  - generic [ref=e175]: Metrics
+            - listitem [ref=e176]:
+              - link "Logs" [ref=e178] [cursor=pointer]:
+                - /url: /logs
+                - generic [ref=e179]:
+                  - img [ref=e180]
+                  - generic [ref=e183]: Logs
+          - button [ref=e184] [cursor=pointer]
+          - generic [ref=e185]:
+            - list "Useful links and tools" [ref=e186]:
+              - listitem [ref=e187]:
+                - link "Integrations" [ref=e189] [cursor=pointer]:
+                  - /url: /integrations
+                  - generic [ref=e190]:
+                    - img [ref=e191]
+                    - generic [ref=e194]: Integrations
+              - listitem [ref=e195]:
+                - link "Profile" [ref=e197] [cursor=pointer]:
+                  - /url: /personal-settings
+                  - generic [ref=e198]:
+                    - img [ref=e200]
+                    - generic [ref=e203]:
+                      - generic [ref=e205]:
+                        - generic [ref=e208]: isaac.mani@gammacom.es
+                        - generic [ref=e209]: isaac.mani@gammacom.es
+                      - generic [ref=e211]:
+                        - generic [ref=e214]: Gamma Telecomunicaciones
+                        - generic [ref=e216]: Gamma Telecomunicaciones
+            - generic [ref=e217]:
+              - link "Invite" [disabled] [ref=e219] [cursor=pointer]:
+                - /url: /organization-settings/users/invite
+                - generic [ref=e220]:
+                  - img [ref=e221]
+                  - generic [ref=e223]: Invite
+              - button "Support" [disabled] [ref=e225] [cursor=pointer]:
+                - generic [ref=e226]:
+                  - img [ref=e227]
+                  - generic [ref=e229]: Support
+              - link "NEW Help" [ref=e231] [cursor=pointer]:
+                - /url: /help
+                - generic [ref=e232]:
+                  - generic [ref=e233]: NEW
+                  - img [ref=e234]:
+                    - img [ref=e235]
+                  - generic [ref=e239]: Help
+    - generic [ref=e241]:
+      - banner [ref=e242]:
+        - generic [ref=e243]:
+          - link "Integrations" [ref=e245] [cursor=pointer]:
+            - /url: /integrations
+          - generic [ref=e246]:
+            - img [ref=e247]
+            - generic [ref=e249]: Amazon Web Services
+      - generic [ref=e250]:
+        - alert [ref=e251]:
+          - generic [ref=e252]:
+            - button "Close message" [ref=e253] [cursor=pointer]:
+              - generic [ref=e254]:
+                - img
+            - generic [ref=e256]:
+              - strong [ref=e257]: "Improve resource coverage:"
+              - text: You have not enabled resource collection for
+              - strong [ref=e258]: "1"
+              - text: account.
+              - generic [ref=e259] [cursor=pointer]: Enable resource collection
+        - generic [ref=e261]:
+          - img "amazon-web-services" [ref=e262]
+          - generic [ref=e263]:
+            - heading "Amazon Web Services" [level=1] [ref=e265]
+            - generic [ref=e266]:
+              - text: by
+              - link "Datadog" [ref=e267] [cursor=pointer]:
+                - /url: /
+              - generic [ref=e271]: Datadog Supported
+            - generic [ref=e272]: Amazon Web Services (AWS) is a collection of web services that together make up a cloud computing platform.
+          - button "Learn More" [ref=e274] [cursor=pointer]:
+            - text: Learn More
+            - img [ref=e275]
+          - generic [ref=e278]:
+            - img [ref=e280]
+            - text: Installed
+        - tablist [ref=e282]:
+          - tab "Configuration" [selected] [ref=e284] [cursor=pointer]:
+            - generic [ref=e287]: Configuration
+          - tab "AWS Integrations" [ref=e289] [cursor=pointer]:
+            - generic [ref=e292]: AWS Integrations
+        - generic [ref=e293]:
+          - generic [ref=e294]:
+            - generic [ref=e299]:
+              - img [ref=e300]
+              - generic [ref=e302]:
+                - generic [ref=e303]: Search AWS accounts by ID, name, or tags
+                - textbox [ref=e304]
+            - link "Add AWS Account(s)" [ref=e306] [cursor=pointer]:
+              - /url: /integrations/amazon-web-services/add
+              - generic [ref=e307]:
+                - img
+              - text: Add AWS Account(s)
+          - generic [ref=e308]:
+            - generic [ref=e309]:
+              - generic [ref=e310]: Showing 1 Account
+              - generic [ref=e316] [cursor=pointer]:
+                - heading "272436634229" [level=4] [ref=e318]:
+                  - generic [ref=e319]: "272436634229"
+                - generic [ref=e322]: Warning
+            - generic [ref=e326]:
+              - generic [ref=e327]:
+                - generic [ref=e328]:
+                  - heading "272436634229" [level=2] [ref=e330]
+                  - button "Set Permissions" [ref=e332] [cursor=pointer]:
+                    - generic [ref=e333]:
+                      - img
+                    - text: Set Permissions
+                - tablist [ref=e334]:
+                  - generic [ref=e335]:
+                    - tab "Issues" [selected] [ref=e337] [cursor=pointer]:
+                      - generic [ref=e340]: Issues
+                    - tab "Account Details" [ref=e344] [cursor=pointer]:
+                      - generic [ref=e347]: Account Details
+                    - tab "General" [ref=e349] [cursor=pointer]:
+                      - generic [ref=e352]: General
+                    - tab "Metric Collection" [ref=e354] [cursor=pointer]:
+                      - generic [ref=e357]: Metric Collection
+                    - tab "Log Collection" [ref=e359] [cursor=pointer]:
+                      - generic [ref=e362]: Log Collection
+                    - tab "Resource Collection" [ref=e364] [cursor=pointer]:
+                      - generic [ref=e367]: Resource Collection
+                    - tab "Serverless Telemetry" [ref=e369] [cursor=pointer]:
+                      - generic [ref=e372]: Serverless Telemetry
+              - generic [ref=e373]:
+                - heading "Issues" [level=2] [ref=e374]
+                - button "Resolve All AWS Permissions issues" [ref=e376] [cursor=pointer]:
+                  - generic [ref=e378]:
+                    - img [ref=e379]
+                    - generic [ref=e381]: Resolve All AWS Permissions issues
+                - generic [ref=e386]:
+                  - generic [ref=e387]:
+                    - generic [ref=e388]:
+                      - generic [ref=e390]: Warning
+                      - generic [ref=e391]: Datadog is not authorized to monitor some of your services.
+                      - generic [ref=e392]:
+                        - text: "Last seen:"
+                        - time [ref=e393]: 3 minutes ago
+                    - generic [ref=e395]:
+                      - text: Add
+                      - generic [ref=e399]: 2 permissions
+                      - text: to the Datadog IAM role in AWS to enable data collection from your AWS services.
+                  - button "Configure" [ref=e401] [cursor=pointer]:
+                    - text: Configure
+                    - generic [ref=e402]:
+                      - img
+                - generic [ref=e404]:
+                  - generic [ref=e405]:
+                    - generic [ref=e406]:
+                      - generic [ref=e407]: You may be missing out on other important insights.
+                      - generic [ref=e408]:
+                        - text: "Last seen:"
+                        - time [ref=e409]: 7 minutes ago
+                    - generic [ref=e411]: We've detected that 1 Datadog feature you've enabled can use additional AWS permissions.
+                    - generic [ref=e413]:
+                      - generic [ref=e414]: "Used by:"
+                      - generic [ref=e415]:
+                        - generic [ref=e416]:
+                          - img
+                        - generic [ref=e419]: Resource Catalog
+                  - button "Learn More" [ref=e421] [cursor=pointer]:
+                    - text: Learn More
+                    - generic [ref=e422]:
+                      - img
+              - generic [ref=e424]:
+                - button [disabled] [ref=e425]: Cancel
+                - button [disabled] [ref=e426]: Save
+    - contentinfo "Datadog Copyright and Legal Information" [ref=e427]:
+      - list [ref=e429]:
+        - listitem [ref=e430]: Copyright Datadog, Inc. 2026
+        - listitem [ref=e431]:
+          - generic [ref=e432]: "Version:"
+          - text: "35.120061625"
+        - listitem [ref=e433]:
+          - link "Master Subscription Agreement" [ref=e434] [cursor=pointer]:
+            - /url: https://www.datadoghq.com/legal/msa/
+        - listitem [ref=e435]:
+          - link "Privacy Policy" [ref=e436] [cursor=pointer]:
+            - /url: https://www.datadoghq.com/legal/privacy/
+        - listitem [ref=e437]:
+          - link "Cookie Policy" [ref=e438] [cursor=pointer]:
+            - /url: https://www.datadoghq.com/legal/cookies/
+        - listitem [ref=e439]:
+          - generic [ref=e440]:
+            - 'link "Datadog Status : All Systems Operational" [ref=e441] [cursor=pointer]':
+              - /url: https://status.datadoghq.eu
+              - text: Datadog Status →
+              - generic [ref=e442]: ": All Systems Operational"
+            - generic [ref=e445]: All Systems Operational

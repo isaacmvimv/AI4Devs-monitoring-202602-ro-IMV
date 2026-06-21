@@ -1,0 +1,16 @@
+[   42001ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://app.datadoghq.eu/api/ui/login/recaptcha?next=%2Fdashboard%2Farj-59t-tut%2Flti-project---ec2-monitoring:0
+[   63331ms] [WARNING] Duplicate route path: /setup/vercel/site-selection-embedded @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63333ms] [WARNING] Duplicate route path: /rum/application/create @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63334ms] [WARNING] Duplicate route path: /ci/settings/visibility/repositories @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63334ms] [WARNING] Duplicate route path: /ci/settings/visibility/ingestion @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63334ms] [WARNING] Duplicate route path: /ci/settings/visibility/github @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63334ms] [WARNING] Duplicate route path: /ci/settings/visibility/azure-devops @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63334ms] [WARNING] Duplicate route path: /ci/settings/test-optimization/default @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63335ms] [WARNING] Duplicate route path: /ci/settings/test-optimization/advanced-features @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63335ms] [WARNING] Duplicate route path: /ci/settings/test-optimization/flaky-test-management @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63337ms] [WARNING] Duplicate route path: /personal-settings/change-password @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63340ms] [WARNING] Duplicate route path: /software/settings/get-started @ https://static.datadoghq.com/static/v/35.120061625/js/spa-rspack.min.js:450
+[   63788ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://app.datadoghq.eu/dashboard/arj-59t-tut/lti-project---ec2-monitoring:0
+[   68251ms] [WARNING] #config-init is missing. You are either outside the app or your mako page is missing the configuration template @ https://static.datadoghq.com/static/c/545637/chunk-73bf17848c8c11ec.min.js:0
+[   70145ms] [ERROR] Conversation Field: 22994316562075 is not a customer editable field. @ https://static.zdassets.com/web_widget/messenger/latest/web-widget-5433-71f45fc.js:0
+[   70145ms] [ERROR] Conversation Field: 25184603 is not a customer editable field. @ https://static.zdassets.com/web_widget/messenger/latest/web-widget-5433-71f45fc.js:0
